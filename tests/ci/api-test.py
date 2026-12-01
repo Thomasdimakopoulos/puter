@@ -14,8 +14,6 @@ import cxc_toolkit
 import common
 
 
-import utils.transport
-import utils.session
 def update_server_config():
     # Load the config file
     config_file = f"{os.getcwd()}/volatile/config/config.json"
