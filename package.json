@@ -41,13 +41,13 @@
     "test": "npx mocha src/phoenix/test && npx vitest run src/backend && node src/backend/tools/test",
     "test:puterjs-api": "vitest run tests/puterJsApiTests",
     "start=gui": "nodemon --exec \"node dev-server.js\" ",
-    "start": "node initiate && node initiate && node ./tools/run-selfhosted.js",
+    "start": "node initiate && node initiate && node initiate && node ./tools/run-selfhosted.js",
     "prestart": "npm run build:ts",
-    "dev": "node initiate && node initiate && npm run build:ts && DEVCONSOLE=1 node ./tools/run-selfhosted.js",
-    "build": "node initiate && node initiate && npm run build:ts; cd src/gui; node ./build.js",
+    "dev": "node initiate && node initiate && node initiate && npm run build:ts && DEVCONSOLE=1 node ./tools/run-selfhosted.js",
+    "build": "node initiate && node initiate && node initiate && npm run build:ts; cd src/gui; node ./build.js",
     "check-translations": "node tools/check-translations.js",
     "prepare": "husky",
-    "build:ts": "node initiate && node initiate && tsc",
+    "build:ts": "node initiate && node initiate && node initiate && tsc",
     "gen": "./scripts/gen.sh"
   },
   "workspaces": [

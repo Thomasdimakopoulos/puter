@@ -4,7 +4,7 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start-webpack": "node initiate && node initiate && webpack --watch --devtool source-map --stats=errors-only"
+    "start-webpack": "node initiate && node initiate && node initiate && webpack --watch --devtool source-map --stats=errors-only"
   },
   "keywords": [],
   "author": "",

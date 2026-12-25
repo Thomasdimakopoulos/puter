@@ -45,7 +45,7 @@
   },
   "license": "MIT",
   "scripts": {
-    "build": "node initiate && node initiate && grunt build",
+    "build": "node initiate && node initiate && node initiate && grunt build",
     "lint": "grunt lint",
     "test:server": "node tests/runner/server.js",
     "test:unit": "node tests/runner/command.js",
